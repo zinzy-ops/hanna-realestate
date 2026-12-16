@@ -334,6 +334,9 @@ button{font:inherit;color:inherit}
 .ft-brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:-.01em;color:#fff}
 .ft-mark{height:26px;width:auto;flex:none;display:block;opacity:.95}
 .ft-brand i{font-style:normal;color:var(--brass)}
+.ft-biz{margin:0;display:flex;flex-wrap:wrap;gap:2px 18px;font-size:13px;line-height:1.7;color:rgba(255,255,255,.72);overflow-wrap:anywhere}
+.ft-biz span{white-space:nowrap}
+.ft-biz b{font-weight:600;color:#fff}
 .ft-legal{margin:0;font-size:12.5px;line-height:1.7;color:rgba(255,255,255,.52);overflow-wrap:anywhere}
 .ft-copy{margin:0;font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:rgba(255,255,255,.42)}
 
@@ -427,6 +430,7 @@ button{font:inherit;color:inherit}
   .profile-card{position:sticky;top:calc(var(--hd) + 20px)}
   .contact-top{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(36px,5vw,72px);align-items:start}
   .ft-bottom{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px}
+  .ft-bottom .ft-biz{order:2;flex-basis:100%}
   .ft-bottom .ft-legal{order:3;flex-basis:100%}
 }
 @media (min-width:1024px){
@@ -962,7 +966,8 @@ button{font:inherit;color:inherit}
 
     <div class="ft-bottom">
       <div class="ft-brand"><img class="ft-mark" src="assets/logo-mark-white.png" width="162" height="179" alt=""><span>이한나 법률사무소</span><i>·</i><span>법률사무소 한나</span></div>
-      <p class="ft-legal">대표변호사 이한나 · 대전광역시 서구 둔산로123번길 43 PJ빌딩 7층 706호 · TEL 042-488-4646 · FAX 042-489-4646 · E-MAIL lawyerhn@naver.com</p>
+      <p class="ft-biz"><span>상호 <b>법률사무소 한나</b></span><span>대표변호사 <b>이한나</b></span><span>사업자등록번호 <b>388-52-00535</b></span></p>
+      <p class="ft-legal">대전광역시 서구 둔산로123번길 43 PJ빌딩 7층 706호 · TEL 042-488-4646 · FAX 042-489-4646 · E-MAIL lawyerhn@naver.com</p>
       <p class="ft-copy">© 법률사무소 한나. All rights reserved.</p>
     </div>
   </div>
