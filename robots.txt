@@ -23,4 +23,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://zinzy-ops.github.io/hanna-realestate/sitemap.xml
+Sitemap: https://estate.hannalaw.kr/sitemap.xml
